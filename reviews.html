@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>공사 후기 — 시공 사례 사진과 고객 후기 | 조이컴퍼니</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/common.js"></script>
+</head>
+<body data-page="reviews">
+  <header id="site-header"></header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="content">
+      <p class="page-eyebrow">Archive</p>
+      <h1 class="page-title">공사 후기</h1>
+      <p class="page-desc">조이컴퍼니가 완공한 공간과 고객님의 후기를 모았습니다. 카드를 누르면 공사 전·후 사진을 볼 수 있습니다.</p>
+
+      <div class="chips" id="chips"></div>
+
+      <div class="toolbar">
+        <span id="result-count"></span>
+        <select id="sort" aria-label="정렬">
+          <option value="latest">최신 완공순</option>
+          <option value="area">면적 큰 순</option>
+          <option value="rating">평점 높은 순</option>
+        </select>
+      </div>
+
+      <div class="grid" id="review-grid"></div>
+    </main>
+  </div>
+
+  <footer id="site-footer"></footer>
+
+  <script src="data/reviews.js"></script>
+  <script src="js/reviews.js"></script>
+</body>
+</html>

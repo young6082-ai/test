@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>공사 일정 — 진행 중·예정 공사 현황 | 조이컴퍼니</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/schedule.css" />
+  <script src="js/common.js"></script>
+</head>
+<body data-page="schedule">
+  <header id="site-header"></header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="content">
+      <p class="page-eyebrow">Schedule</p>
+      <h1 class="page-title">공사 일정</h1>
+      <p class="page-desc">지금 진행 중인 공사와 예정된 공사를 확인하세요. 막대를 누르면 공정 상세가 열립니다.</p>
+
+      <div class="cal-head">
+        <button class="cal-nav" id="prev" aria-label="이전 달">‹</button>
+        <h2 id="cal-title"></h2>
+        <button class="cal-nav" id="next" aria-label="다음 달">›</button>
+        <div class="cal-filters" id="cal-filters"></div>
+        <button class="btn sm" id="today">오늘</button>
+      </div>
+
+      <div class="cal">
+        <div class="cal-dow"><div>일</div><div>월</div><div>화</div><div>수</div><div>목</div><div>금</div><div>토</div></div>
+        <div id="cal-body"></div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><small>진행 중인 공사</small><strong id="stat-ing">0</strong></div>
+        <div class="stat"><small>예정된 공사</small><strong id="stat-plan">0</strong></div>
+        <div class="stat"><small>이번 달 완공</small><strong id="stat-done">0</strong></div>
+      </div>
+
+      <div class="list-head">
+        <h2>공사 현황<small id="list-count"></small></h2>
+        <a class="more" href="reviews.html" style="font-size:14px;color:var(--accent);font-weight:600">완공 후기 보기 →</a>
+      </div>
+      <div class="proj-grid" id="proj-grid"></div>
+    </main>
+  </div>
+
+  <footer id="site-footer"></footer>
+
+  <script src="data/schedule.js"></script>
+  <script src="js/schedule.js"></script>
+</body>
+</html>
